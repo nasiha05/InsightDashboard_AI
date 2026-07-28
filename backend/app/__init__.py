@@ -1,0 +1,1 @@
+"""InsightBoard AI backend package."""

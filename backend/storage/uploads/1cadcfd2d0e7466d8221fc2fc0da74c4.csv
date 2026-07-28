@@ -1,0 +1,13 @@
+order_date,region,category,sales,orders,profit,is_returning
+2026-01-15,APAC,Software,32000,820,9800,true
+2026-02-18,EMEA,Hardware,38000,940,11200,true
+2026-03-20,NA,Services,34000,890,10400,false
+2026-04-22,APAC,Software,52000,1280,17100,true
+2026-05-11,NA,Software,61000,1510,20200,true
+2026-06-09,EMEA,Services,72000,1780,24600,false
+2026-07-17,APAC,Hardware,69000,1690,23100,true
+2026-08-21,NA,Software,74000,1840,25200,true
+2026-09-19,EMEA,Software,79000,1930,27600,false
+2026-10-23,APAC,Services,84000,2050,29400,true
+2026-11-12,NA,Hardware,88000,2140,31600,true
+2026-12-16,EMEA,Software,91000,2280,33800,false
